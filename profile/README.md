@@ -60,4 +60,4 @@ Contributions welcome — see [CONTRIBUTING.md](https://github.com/KlaatAI/klaat
 - **Website:** [klaatai.com](https://klaatai.com)
 - **Docs:** [klaatai.com/docs](https://klaatai.com/docs)
 - **Issues / feedback:** issues@klaatai.com
-- **Enterprise:** enterprise@klaatai.com
+- **Enterprise:** contact@klaatai.com
